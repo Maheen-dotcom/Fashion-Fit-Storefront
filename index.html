@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fashion Fit — trendy, comfortable and affordable fashion that fits you.">
+    <title>Fashion Fit | Style That Fits You</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="announcement-bar">
+        <span>✨ New season, new style!</span>
+        <span>Free delivery on orders of Rs. 3,000 or more</span>
+        <span>Use <strong>FASHION10</strong> for 10% off</span>
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#home" data-page-link="home" aria-label="Fashion Fit home">
+            <span class="brand-icon">✦</span>
+            <span>Fashion<span class="brand-accent">Fit</span><small>STYLE THAT FITS YOU</small></span>
+        </a>
+
+        <button class="mobile-menu-button" id="mobile-menu-button" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+            <button class="nav-link active" data-page-link="home">Home</button>
+            <button class="nav-link" data-page-link="shop">Shop</button>
+            <button class="nav-link" data-page-link="deals">Deals & Cart</button>
+            <button class="nav-link" data-page-link="marketer">Marketer Page</button>
+            <button class="nav-link" data-page-link="contact">Contact</button>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-button" id="search-toggle" aria-label="Search products">⌕</button>
+            <button class="cart-header-button" data-page-link="deals" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+        </div>
+    </header>
+
+    <div class="search-strip" id="search-strip" hidden>
+        <label for="product-search">Find your style</label>
+        <input id="product-search" type="search" placeholder="Search kurtas, dresses, bags...">
+        <button class="button button-small" id="search-submit">Search</button>
+        <button class="text-button" id="search-close">Close</button>
+    </div>
+
+    <main>
+        <section class="page-section active-page" id="home-page" data-page="home">
+            <section class="hero-section">
+                <div class="hero-copy">
+                    <span class="eyebrow">YOUR STYLE, YOUR STORY</span>
+                    <h1>Find the look<br>that feels <em>like you.</em></h1>
+                    <p>Fresh fits, happy colours and everyday comfort. Discover styles made to move with you.</p>
+                    <div class="hero-buttons">
+                        <button class="button button-primary" data-page-link="shop">Shop the collection <span>→</span></button>
+                        <button class="button button-outline" data-page-link="deals">Explore offers</button>
+                    </div>
+                    <div class="hero-social-proof"><span class="avatar-stack">●●●</span><span>Loved for comfort, chosen for style.</span></div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-shape shape-one"></div>
+                    <div class="hero-shape shape-two"></div>
+                    <img src="images/hero.jpg" alt="Fashion Fit seasonal clothing collection" class="hero-image" onerror="this.classList.add('image-missing')">
+                    <div class="hero-sticker">NEW<br><strong>DROP!</strong></div>
+                    <div class="hero-caption"><strong>THE EVERYDAY EDIT</strong><span>Comfort meets confidence.</span></div>
+                </div>
+            </section>
+
+            <section class="benefits-row" aria-label="Shopping benefits">
+                <article class="benefit-item"><span class="benefit-icon teal-icon">↗</span><div><strong>Free Shipping</strong><small>On orders above Rs. 3,000</small></div></article>
+                <article class="benefit-item"><span class="benefit-icon yellow-icon">✦</span><div><strong>Reward Points</strong><small>Earn points with every order</small></div></article>
+                <article class="benefit-item"><span class="benefit-icon coral-icon">♡</span><div><strong>Easy Shopping</strong><small>Simple and friendly experience</small></div></article>
+                <article class="benefit-item"><span class="benefit-icon purple-icon">✓</span><div><strong>Style for Every Day</strong><small>Comfortable, colourful choices</small></div></article>
+            </section>
+
+            <section class="content-section collection-section">
+                <div class="section-heading">
+                    <div><span class="eyebrow">A LITTLE SOMETHING FOR EVERY YOU</span><h2>Meet your new <em>favourites</em></h2></div>
+                    <button class="text-link" data-page-link="shop">View all products →</button>
+                </div>
+                <div class="persona-feature-note" id="home-persona-note">Our latest favourites, picked for you.</div>
+                <div class="product-grid" id="home-product-grid"></div>
+            </section>
+
+            <section class="promo-banner">
+                <div class="promo-banner-decoration">✦</div>
+                <div><span class="eyebrow">A LITTLE TREAT FROM US</span><h2>Good style. <em>Better prices.</em></h2><p>Use your welcome code on your first demo order.</p></div>
+                <div class="promo-code-block"><span>YOUR CODE</span><strong>FASHION10</strong><button class="button button-light" id="copy-coupon-home">Copy code</button></div>
+            </section>
+
+            <section class="content-section persona-preview-section">
+                <div class="section-heading"><div><span class="eyebrow">MADE FOR DIFFERENT LIFESTYLES</span><h2>What is your <em>fashion mood?</em></h2></div></div>
+                <p class="section-intro">Choose a customer profile and Fashion Fit will change the featured products to match that shopper's interests.</p>
+                <div class="persona-mini-grid" id="home-persona-grid"></div>
+                <button class="button button-secondary" data-page-link="marketer">Explore customer insights →</button>
+            </section>
+
+            <section class="newsletter-section" id="newsletter-home">
+                <div class="newsletter-art">✉</div>
+                <div class="newsletter-copy"><span class="eyebrow">THE FIT LETTER</span><h2>A little style in <em>your inbox.</em></h2><p>Sign up for new drops, special offers and outfit inspiration.</p></div>
+                <form class="newsletter-form" data-newsletter-form>
+                    <label class="sr-only" for="newsletter-email-home">Email address</label>
+                    <input id="newsletter-email-home" type="email" placeholder="Enter your email address" required>
+                    <button class="button button-primary" type="submit">Sign me up</button>
+                    <small class="form-message" aria-live="polite"></small>
+                </form>
+            </section>
+        </section>
+
+        <section class="page-section" id="shop-page" data-page="shop">
+            <section class="page-hero shop-page-hero">
+                <span class="eyebrow">THE FASHION FIT EDIT</span>
+                <h1>Shop your <em>kind of style.</em></h1>
+                <p>From easy everyday looks to little statement pieces, find something that feels just right.</p>
+                <div class="shop-hero-bubbles"><span>New arrivals</span><span>Everyday comfort</span><span>Feel-good fashion</span></div>
+            </section>
+            <section class="content-section shop-section">
+                <div class="shop-toolbar">
+                    <div><span class="eyebrow">THE COLLECTION</span><h2>All the good stuff</h2></div>
+                    <div class="shop-controls">
+                        <label for="category-filter">Category</label>
+                        <select id="category-filter"><option value="all">All products</option><option value="Tops">Tops</option><option value="Co-ords">Co-ords</option><option value="Dresses">Dresses</option><option value="Outerwear">Outerwear</option><option value="Accessories">Accessories</option></select>
+                        <label for="sort-products" class="sort-label">Sort</label>
+                        <select id="sort-products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select>
+                    </div>
+                </div>
+                <p class="persona-feature-note" id="shop-persona-note">Showing the full Fashion Fit collection.</p>
+                <div class="product-grid" id="shop-product-grid"></div>
+            </section>
+        </section>
+
+        <section class="page-section" id="deals-page" data-page="deals">
+            <section class="flash-sale-banner">
+                <div class="flash-sale-copy"><span class="eyebrow">A LITTLE SHOPPING EXCITEMENT</span><h1>FLASH SALE <span>✦</span></h1><p>Enjoy up to 20% off selected styles. Don't let your favourites wait!</p></div>
+                <div class="countdown-panel"><small>OFFER ENDS IN</small><div class="countdown" id="countdown"><span><strong id="count-hours">00</strong><small>HRS</small></span><b>:</b><span><strong id="count-minutes">00</strong><small>MIN</small></span><b>:</b><span><strong id="count-seconds">00</strong><small>SEC</small></span></div></div>
+            </section>
+
+            <section class="content-section cart-layout-section">
+                <div class="section-heading"><div><span class="eyebrow">YOUR PICKS</span><h2>Your shopping <em>bag</em></h2></div><button class="text-link" data-page-link="shop">← Continue shopping</button></div>
+                <div class="cart-layout">
+                    <div class="cart-main-panel">
+                        <div id="cart-items" class="cart-items"><div class="empty-cart"><span>🛍️</span><h3>Your bag is waiting for something lovely.</h3><p>Add a few favourites and they will appear here.</p><button class="button button-primary" data-page-link="shop">Explore products</button></div></div>
+                        <div class="cart-recommendations"><div class="mini-section-title"><div><span class="eyebrow">GOES WELL WITH</span><h3>You may also like</h3></div><span class="pill-label">Cross-selling</span></div><div id="cross-sell-grid" class="cross-sell-grid"></div></div>
+                    </div>
+                    <aside class="cart-sidebar">
+                        <div class="order-summary-card"><h3>Order summary</h3><div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">Rs. 0</strong></div><div class="summary-line"><span>Discount</span><strong class="discount-value" id="cart-discount">− Rs. 0</strong></div><div class="summary-line"><span>Delivery</span><strong id="cart-shipping">Rs. 0</strong></div><div class="coupon-box"><label for="coupon-input">Have a coupon?</label><div><input id="coupon-input" type="text" placeholder="Enter code" autocomplete="off"><button class="button button-small" id="apply-coupon">Apply</button></div><small id="coupon-message" class="form-message" aria-live="polite">Try FASHION10 for 10% off.</small></div><div class="summary-total"><span>Total</span><strong id="cart-total">Rs. 0</strong></div><button class="button button-primary checkout-button" id="demo-checkout">Complete demo order</button><small class="demo-note">Demo only — no payment is collected.</small></div>
+                        <div class="shipping-card"><div class="shipping-card-heading"><span class="shipping-icon">🚚</span><strong>Free shipping treat!</strong></div><p id="shipping-message">Add products to start your free-shipping progress.</p><div class="progress-track"><div id="shipping-progress" class="progress-fill"></div></div><small>Free delivery on orders of Rs. 3,000+</small></div>
+                        <div class="loyalty-card"><div class="loyalty-star">✦</div><div><span class="eyebrow">FASHION FIT REWARDS</span><h3><span id="loyalty-points">0</span> points</h3><p>Earn 1 point for every Rs. 100 spent on a completed demo order.</p></div></div>
+                    </aside>
+                </div>
+            </section>
+
+            <section class="content-section upsell-section"><div class="upsell-card"><div class="upsell-tag">A LITTLE UPGRADE</div><div class="upsell-image-wrap"><img src="images/product2.jpg" alt="Premium printed co-ord set" onerror="this.classList.add('image-missing')"></div><div class="upsell-copy"><span class="eyebrow">UPSELLING OFFER</span><h2>Ready for the <em>premium edit?</em></h2><p>Upgrade your everyday look with our Premium Printed Co-ord Set. A little extra detail, a little extra wow.</p><div class="upsell-price"><strong>Rs. 3,499</strong><del>Rs. 3,899</del></div><button class="button button-primary" id="add-upsell">Add premium option</button></div></div></section>
+        </section>
+
+        <section class="page-section" id="marketer-page" data-page="marketer">
+            <section class="page-hero marketer-page-hero"><span class="eyebrow">BEHIND THE BRAND</span><h1>Marketing with a <em>little more meaning.</em></h1><p>Understand our customers, plan our promotions and see how Fashion Fit can grow.</p></section>
+
+            <section class="content-section marketer-content">
+                <div class="section-heading"><div><span class="eyebrow">KNOW WHO WE'RE STYLING</span><h2>Our customer <em>personas</em></h2></div></div>
+                <p class="section-intro">Each persona represents a different way customers live, shop and choose fashion. Select a persona to change the products featured in the store.</p>
+                <div class="persona-cards" id="persona-cards"></div>
+                <div class="persona-selected-message" id="persona-selected-message" aria-live="polite">Select a customer persona to personalize the store's featured products.</div>
+
+                <div class="marketer-divider"></div>
+                <div class="section-heading"><div><span class="eyebrow">GET THE WORD OUT</span><h2>Promotion <em>planner</em></h2></div><span class="pill-label">Six promotion tools</span></div>
+                <p class="section-intro">Plan how Fashion Fit will communicate with customers. Each tool is classified as Above-the-Line (ATL) or Below-the-Line (BTL).</p>
+                <div class="promotion-table-wrap"><table class="promotion-table"><thead><tr><th>Promotion tool</th><th>Classification</th><th>Fashion Fit activity</th><th>Include in plan</th></tr></thead><tbody id="promotion-table-body"></tbody></table></div>
+                <div class="promotion-plan-summary"><strong id="promotion-plan-count">0 of 6 tools selected</strong><span id="promotion-plan-note">Select the activities you would include in the campaign.</span></div>
+
+                <div class="marketer-divider"></div>
+                <div class="market-partner-grid">
+                    <section class="market-share-panel"><div class="section-heading compact-heading"><div><span class="eyebrow">OUR PLACE IN THE MARKET</span><h2>Market share <em>calculator</em></h2></div></div><p>Enter estimated sales for Fashion Fit and total market sales to calculate our market share.</p><form id="market-share-form" class="market-share-form"><label for="our-sales">Fashion Fit sales (units)</label><input id="our-sales" type="number" min="0" step="1" value="2500" required><label for="total-sales">Total market sales (units)</label><input id="total-sales" type="number" min="1" step="1" value="10000" required><button class="button button-secondary" type="submit">Calculate market share</button><small id="market-share-message" class="form-message" aria-live="polite"></small></form><div class="market-result"><div class="donut-chart" id="market-donut" role="img" aria-label="Market share chart"><span id="market-share-percent">25%</span></div><div class="chart-legend"><span><i class="legend-dot fit-dot"></i>Fashion Fit <strong id="market-share-legend">25%</strong></span><span><i class="legend-dot other-dot"></i>Other brands <strong id="other-share-legend">75%</strong></span></div></div></section>
+
+                    <section class="partners-panel"><div class="section-heading compact-heading"><div><span class="eyebrow">GREAT BRANDS, GOOD COMPANY</span><h2>Cross-promotion <em>partners</em></h2></div></div><p>These are three concept partner brands from different industries. They do not compete with Fashion Fit, so both sides can introduce their audiences to something new.</p><div class="partner-cards"><article class="partner-card partner-skin"><span class="partner-emoji">✿</span><div><h3>GlowSkin</h3><small>Skincare & beauty</small><p>Co-create a “Get Ready” campaign with skincare tips and outfit inspiration.</p></div></article><article class="partner-card partner-fuel"><span class="partner-emoji">❋</span><div><h3>FitFuel</h3><small>Healthy snacks</small><p>Pair wellness-themed content with comfortable everyday looks.</p></div></article><article class="partner-card partner-study"><span class="partner-emoji">✎</span><div><h3>StudyNest</h3><small>Stationery & lifestyle</small><p>Promote a student style bundle with study essentials and casual outfits.</p></div></article></div></section>
+                </div>
+            </section>
+        </section>
+
+        <section class="page-section" id="contact-page" data-page="contact">
+            <section class="page-hero contact-page-hero"><span class="eyebrow">WE'D LOVE TO HEAR FROM YOU</span><h1>Let's keep in <em>touch.</em></h1><p>Questions, style ideas or just want to say hello? Send Fashion Fit a message.</p></section>
+            <section class="content-section contact-content"><div class="contact-card"><div class="contact-card-art"><span>♡</span><h2>Stay colourful.<br>Stay you.</h2><p>Fashion Fit — Style That Fits You.</p></div><form id="contact-form" class="contact-form"><label for="contact-name">Your name</label><input id="contact-name" type="text" placeholder="Enter your name" required><label for="contact-email">Email address</label><input id="contact-email" type="email" placeholder="Enter your email" required><label for="contact-message">Your message</label><textarea id="contact-message" rows="4" placeholder="Write your message..." required></textarea><button class="button button-primary" type="submit">Send message</button><small class="form-message" id="contact-message-status" aria-live="polite">Demo form — your message will be saved in this browser only.</small></form></div></section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-main"><div class="footer-brand"><a class="brand footer-logo" href="#home" data-page-link="home"><span class="brand-icon">✦</span><span>Fashion<span class="brand-accent">Fit</span><small>STYLE THAT FITS YOU</small></span></a><p>Trendy, comfortable and affordable fashion for every kind of you.</p></div><div class="footer-links"><strong>Explore</strong><button data-page-link="home">Home</button><button data-page-link="shop">Shop collection</button><button data-page-link="deals">Deals & cart</button></div><div class="footer-links"><strong>For the brand</strong><button data-page-link="marketer">Marketer page</button><button data-page-link="contact">Contact</button></div><div class="footer-news"><strong>Get the Fit Letter</strong><p>New styles and feel-good offers, occasionally.</p><form data-newsletter-form class="footer-news-form"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button type="submit" aria-label="Subscribe">→</button><small class="form-message" aria-live="polite"></small></form></div></div>
+        <div class="footer-bottom"><span>© <span id="current-year"></span> Fashion Fit. Style That Fits You.</span><span>Student project storefront · Demo experience only</span></div>
+    </footer>
+
+    <div class="toast-message" id="toast-message" role="status" aria-live="polite"></div>
+</body>
+</html>
