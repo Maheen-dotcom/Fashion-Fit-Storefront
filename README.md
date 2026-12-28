@@ -148,10 +148,10 @@ The checkout is a demonstration feature and does not process real payments. News
 ## 8. Project Links
 
 **Live Website:**  
-[Add your GitHub Pages link here]
+https://maheen-dotcom.github.io/Fashion-Fit-Storefront/
 
 **GitHub Repository:**  
-[Add your GitHub repository link here]
+https://github.com/Maheen-dotcom/Fashion-Fit-Storefront
 
 ## 9. Conclusion
 
